@@ -17,7 +17,6 @@ I work on GenAI backend systems and ML evaluation, with a research background in
 - **[repro-instance-level-costs](https://github.com/vbabenko97/repro-instance-level-costs)** — agent-driven reproduction of an ICML 2026 paper on cost-sensitive classifier evaluation. The headline result reproduces on Jigsaw; cost-weighted training only partially; fine-tuned-model results were not reproduced.
 - **[finance-bot](https://github.com/vbabenko97/finance-bot)** — single-user Telegram finance bot built with Python, AWS Lambda and DynamoDB, with Terraform infrastructure, recurring bookings and CSV export.
 - **[RFOCT](https://github.com/vbabenko97/RFOCT)** — research/reference implementation of Random Forest of Optimal-Complexity Trees, the medical-image classification algorithm from my first-author 2023 paper in *Cybernetics and Systems Analysis*.
-- **[ABPMHemodynamicCoupling](https://github.com/vbabenko97/ABPMHemodynamicCoupling)** — research pipeline for stress-linked blood-pressure analysis, with subject-level modelling, cohort statistics and a Streamlit review interface. Supports our IEEE ELNANO 2026 work.
 
 ## Research
 
