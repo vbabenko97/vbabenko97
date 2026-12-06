@@ -6,13 +6,15 @@ I work on GenAI backend systems and ML evaluation, with a research background in
 
 ## Engineering
 
-- **Production GenAI:** built and operated a FastAPI/AWS backend for multimodal generation, integrated external AI providers, and implemented retries, tracing, cost monitoring and asynchronous inference workflows.
+- **Current work:** as the sole developer, built an internal RAG assistant for an NGO client, in production since August 2026: TypeScript/Deno on Supabase Edge Functions, a tool-calling agent loop, PostgreSQL text retrieval, and source links assembled in code from tool results. In parallel, developed a LightGBM seven-day fuel-sales forecast for a fuel-retail client and integrated it into the client's existing RAG assistant; the forecast is in controlled beta.
+- **Production GenAI:** developed backend features for a production multimodal generation platform that integrates 15 external AI providers (Python/FastAPI, AWS SQS workers), and initiated, designed and implemented its observability and cost monitoring.
 - **Applied ML:** developed and deployed churn and lifetime-value models, with model- and data-drift monitoring.
-- **Current work:** building an internal knowledge assistant with TypeScript/Deno, PostgreSQL text retrieval, tool use and application-enforced source citations. This project is in progress.
 
 ## Selected projects
 
 - **[clinval-validator](https://github.com/vbabenko97/clinval-validator)** — clinical-ML evaluation tooling for patient leakage, split-sensitivity and subgroup degradation. Python computes the metrics; optional Claude reporting explains the findings. Demonstrated on synthetic/public-schema data.
+- **[fullaura](https://github.com/vbabenko97/fullaura)** — web app in closed beta: say what clothes you need, and an agent searches three shops for real products while code checks each price and stock on the shop's own page. Built for the Meta Global AI Developer Hackathon.
+- **[matchlens-ai](https://github.com/vbabenko97/matchlens-ai)** — explainable football match intelligence from synthetic events: every published line cites the events it came from, and a deterministic validator accepts or rejects each claim an agent proposes. Built with Microsoft Foundry and Azure for the Microsoft × Premier League *Inside the Game* Developer Hackathon.
 - **[repro-survival-model-evaluation](https://github.com/vbabenko97/repro-survival-model-evaluation)** — agent-driven, CPU-only reproduction of an ICML 2026 paper on survival-model evaluation. On METABRIC at reduced scale: one claim reproduced, one graded partial in the repository.
 - **[repro-instance-level-costs](https://github.com/vbabenko97/repro-instance-level-costs)** — agent-driven reproduction of an ICML 2026 paper on cost-sensitive classifier evaluation. The headline result reproduces on Jigsaw; cost-weighted training only partially; fine-tuned-model results were not reproduced.
 - **[finance-bot](https://github.com/vbabenko97/finance-bot)** — single-user Telegram finance bot built with Python, AWS Lambda and DynamoDB, with Terraform infrastructure, recurring bookings and CSV export.
@@ -26,7 +28,7 @@ PhD in Computer Science, **Igor Sikorsky Kyiv Polytechnic Institute (2025)**. My
 
 ## Tools
 
-Python · TypeScript · SQL · FastAPI · PostgreSQL · AWS · Docker · scikit-learn · PyTorch
+Python · TypeScript · SQL · FastAPI · PostgreSQL · AWS · Docker · scikit-learn · PyTorch · LightGBM
 
 ## Contact
 
