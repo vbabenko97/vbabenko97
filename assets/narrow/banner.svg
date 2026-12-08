@@ -120,9 +120,9 @@
 <rect class="candle" width="440" height="715" fill="url(#light)"/>
 <rect width="440" height="715" fill="url(#dusk)"/>
 </g>
-<rect x="8.5" y="8.5" width="423" height="698" rx="5" fill="none" stroke="#dcb873" stroke-opacity=".7"/>
-<rect x="5" y="5" width="7" height="7" fill="#dcb873" transform="rotate(45 8.5 8.5)"/>
-<rect x="5" y="703" width="7" height="7" fill="#dcb873" transform="rotate(45 8.5 706.5)"/>
-<rect x="428" y="5" width="7" height="7" fill="#dcb873" transform="rotate(45 431.5 8.5)"/>
-<rect x="428" y="703" width="7" height="7" fill="#dcb873" transform="rotate(45 431.5 706.5)"/>
+<rect x="4.5" y="4.5" width="431" height="706" rx="5" fill="none" stroke="#dcb873" stroke-opacity=".7"/>
+<rect x="1" y="1" width="7" height="7" fill="#dcb873" transform="rotate(45 4.5 4.5)"/>
+<rect x="1" y="707" width="7" height="7" fill="#dcb873" transform="rotate(45 4.5 710.5)"/>
+<rect x="432" y="1" width="7" height="7" fill="#dcb873" transform="rotate(45 435.5 4.5)"/>
+<rect x="432" y="707" width="7" height="7" fill="#dcb873" transform="rotate(45 435.5 710.5)"/>
 </svg>
